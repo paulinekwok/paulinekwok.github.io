@@ -3,276 +3,700 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pauline Kwok { Data Strategist & Storyteller } </title>
+<title>Pauline Kwok { Data Strategist &amp; Storyteller }</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..600;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap');
-  *,*::before,*::after{box-sizing:border-box;}
-  html{scroll-padding-top:78px;}
-  body{margin:0;padding:58px 0 0;font-family:'Inter',sans-serif;color:#3a3a3a;background:#fff;}
-  .rp-nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(255,255,255,0.9);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:0.5px solid rgba(201,223,218,0.65);box-shadow:0 10px 28px rgba(94,135,136,0.06);padding:16px 48px;display:flex;align-items:center;justify-content:space-between;}
-  .rp-nav-logo{font-size:17px;font-weight:600;color:#2a2a2a;letter-spacing:-0.02em;}
-  .rp-nav-logo span{color:#8EAFAA;}
-  .rp-nav-links{display:flex;gap:30px;align-items:center;}
-  .rp-nav-links a{font-size:12px;font-weight:400;color:#5a5a5a;text-decoration:none;cursor:pointer;transition:color 0.2s;}
-  .rp-nav-links a:hover{color:#5E8788;}
-  .rp-hero{display:grid;grid-template-columns:1fr 2fr;min-height:88vh;position:relative;}
-  .rp-hero-left{position:relative;overflow:hidden;background:linear-gradient(160deg,#8FBFBE 0%,#A9D0CC 32%,#C9DFDA 68%,#D9E2DF 100%);background-size:170% 170%;animation:base-sway 18s ease-in-out infinite;}
-  .rp-hero-left::before,.rp-hero-left::after{content:'';position:absolute;inset:-42%;background-repeat:no-repeat;background-size:160% 160%,190% 190%,220% 220%;filter:blur(12px);pointer-events:none;will-change:transform,opacity,background-position;}
-  .rp-hero-left::before{background:linear-gradient(118deg,rgba(255,255,255,0) 4%,rgba(217,226,223,0.54) 28%,rgba(255,255,255,0) 54%),linear-gradient(238deg,rgba(143,191,190,0) 12%,rgba(143,191,190,0.34) 44%,rgba(143,191,190,0) 76%),linear-gradient(18deg,rgba(255,255,255,0) 20%,rgba(255,255,255,0.22) 48%,rgba(255,255,255,0) 76%);opacity:0.76;animation:silk-wash-a 12s ease-in-out infinite;}
-  .rp-hero-left::after{background:linear-gradient(32deg,rgba(255,255,255,0) 10%,rgba(201,223,218,0.38) 42%,rgba(255,255,255,0) 74%),linear-gradient(305deg,rgba(169,208,204,0.36) 0%,rgba(169,208,204,0) 46%,rgba(143,191,190,0.22) 76%,rgba(143,191,190,0) 100%);opacity:0.62;animation:silk-wash-b 16s ease-in-out infinite;}
-  @keyframes base-sway{0%{background-position:10% 42%}30%{background-position:70% 32%}62%{background-position:92% 78%}100%{background-position:10% 42%}}
-  @keyframes silk-wash-a{0%{transform:translate3d(-18%,-9%,0) scale(1.03) rotate(-7deg);background-position:8% 44%,88% 26%,30% 80%;opacity:0.52}28%{transform:translate3d(7%,5%,0) scale(1.18) rotate(4deg);background-position:66% 32%,30% 74%,78% 38%;opacity:0.82}58%{transform:translate3d(17%,12%,0) scale(1.08) rotate(8deg);background-position:94% 82%,12% 38%,44% 14%;opacity:0.7}100%{transform:translate3d(-18%,-9%,0) scale(1.03) rotate(-7deg);background-position:8% 44%,88% 26%,30% 80%;opacity:0.52}}
-  @keyframes silk-wash-b{0%{transform:translate3d(14%,10%,0) scale(1.13) rotate(5deg);background-position:88% 20%,18% 78%;opacity:0.42}38%{transform:translate3d(-11%,14%,0) scale(1.04) rotate(-5deg);background-position:22% 72%,82% 28%;opacity:0.68}72%{transform:translate3d(-16%,-7%,0) scale(1.16) rotate(2deg);background-position:48% 12%,48% 90%;opacity:0.54}100%{transform:translate3d(14%,10%,0) scale(1.13) rotate(5deg);background-position:88% 20%,18% 78%;opacity:0.42}}
-  .rp-hero-right{background:#fff;display:flex;flex-direction:column;justify-content:center;padding:72px 40px 72px 220px;}
-  .rp-float-card{position:absolute;left:calc(32% - 118px);top:50%;transform:translateY(-50%);background:#fff;border:0.5px solid rgba(201,223,218,0.7);border-radius:14px;padding:36px 28px;text-align:center;width:300px;z-index:10;box-shadow:0 8px 40px rgba(94,135,136,0.13);}
-  .rp-avatar{width:160px;height:160px;border-radius:50%;background:linear-gradient(135deg,#C9DFDA 0%,#8EAFAA 100%);margin:0 auto 16px;display:flex;align-items:center;justify-content:center;overflow:hidden;}
-  .rp-avatar img{width:100%;height:100%;object-fit:cover;display:block;}
-  .rp-card-name{font-size:18px;font-weight:600;color:#2a2a2a;margin:0 0 4px;letter-spacing:-0.02em;line-height:1.25;white-space:nowrap;}
-  .rp-card-divider{width:32px;height:2px;background:#8EAFAA;margin:12px auto 14px;border-radius:2px;}
-  .rp-card-role{font-size:11.2px;letter-spacing:0.14em;text-transform:uppercase;color:#789f9a;margin:0 0 8px;font-weight:500;}
-  .rp-card-location{font-family:'Cormorant Garamond',serif;font-size:13.5px;color:#7a8a8b;margin:0 0 20px;font-weight:400;}
-  .rp-card-socials{display:flex;gap:16px;justify-content:center;}
-  .rp-card-socials a{color:#8FBFBE;font-size:19px;text-decoration:none;opacity:0.9;transition:color 0.2s ease,opacity 0.2s ease,transform 0.2s ease;}
-  .rp-card-socials a:hover{color:#5fbeaf;opacity:1;transform:translateY(-1px);}
-  .rp-hello{font-family:'Inter',sans-serif;font-size:80px;font-weight:700;color:#1a1a1a;line-height:1.0;margin:0 0 12px;letter-spacing:-0.04em;}
-  .rp-hero-sub{font-size:15px;font-weight:300;color:#7a8a8b;margin:0 0 32px;}
-  .rp-hero-btns{display:flex;gap:12px;margin-bottom:32px;}
-  .rp-btn-solid{background:#5E8788;color:#fff;border:none;padding:12px 28px;border-radius:40px;font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;font-family:'Inter',sans-serif;transition:background 0.2s;}
-  .rp-btn-solid:hover{background:#49585A;}
-  .rp-btn-solid:disabled{opacity:0.6;cursor:default;}
-  .rp-btn-outline{background:transparent;color:#5E8788;border:1.5px solid #8FBFBE;padding:12px 28px;border-radius:40px;font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;font-family:'Inter',sans-serif;transition:background 0.25s ease,color 0.25s ease,border-color 0.25s ease,box-shadow 0.25s ease,transform 0.25s ease;}
-  .rp-btn-outline:hover{background:#C9DFDA;color:#3a5e5e;border-color:#C9DFDA;box-shadow:0 8px 22px rgba(143,191,190,0.18);transform:translateY(-1px);}
-  .rp-hero-bio{font-size:12.5px;line-height:1.9;color:#5a5a5a;max-width:420px;}
-  .rp-rule{height:0.5px;background:#edeae5;}
-  .rp-section{padding:72px 52px;max-width:880px;margin:0 auto;}
-  .rp-eyebrow{font-size:10px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:#8EAFAA;margin:0 0 8px;display:flex;align-items:center;gap:10px;}
-  .rp-eyebrow::before{content:'';display:inline-block;width:18px;height:0.5px;background:#8fafaa;}
-  .rp-h2{font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:400;color:#2a2a2a;margin:0 0 44px;line-height:1.1;}
-  .rp-exp-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;}
-  .rp-exp-h3{font-size:13px;font-weight:500;color:#3a3a3a;margin:0;}
-  .rp-dl-btn{background:#5E8788;color:#fff;border:1px solid transparent;padding:8px 18px;border-radius:7px;font-size:11px;font-weight:500;cursor:pointer;font-family:'Inter',sans-serif;display:inline-flex;align-items:center;gap:6px;transition:background 0.25s ease,color 0.25s ease,border-color 0.25s ease,box-shadow 0.25s ease,transform 0.25s ease;}
-  .rp-dl-btn:hover{background:#F4F2EE;color:#3f6364;border-color:#A9D0CC;box-shadow:0 8px 22px rgba(94,135,136,0.12);transform:translateY(-1px);}
-  .rp-job{border:0.5px solid #edeae5;border-radius:10px;padding:24px 28px;margin-bottom:14px;background:#faf9f7;display:grid;grid-template-columns:168px 1fr;gap:20px;}
-  .rp-job-date{font-size:11px;font-weight:500;color:#8EAFAA;margin:0 0 4px;}
-  .rp-job-title{font-size:11px;font-weight:600;color:#5E8788;letter-spacing:0.06em;text-transform:uppercase;margin:0 0 3px;}
-  .rp-job-co{font-family:'Cormorant Garamond',serif;font-size:15.5px;color:#454545;margin:0 0 2px;font-weight:800;}
-  .rp-job-loc{font-size:11px;color:#7a7a7a;margin:0;}
-  .rp-job-body{font-size:13px;line-height:1.8;color:#5a5a5a;}
-  .rp-job-body ul{margin:0;padding-left:16px;}
-  .rp-job-body li{margin-bottom:5px;}
-  .rp-skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:13px;}
-  .rp-skill-box{background:#faf9f7;border:0.5px solid #edeae5;border-radius:10px;padding:20px;}
-  .rp-skill-label{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#5E8788;font-weight:500;margin:0 0 12px;}
-  .rp-pill{display:inline-block;background:#eef5f4;color:#3a5e5e;font-size:11px;padding:4px 10px;border-radius:20px;margin:0 5px 6px 0;border:0.5px solid #C9DFDA;}
-  .rp-proj-card{border:0.5px solid #edeae5;border-radius:10px;overflow:hidden;margin-bottom:14px;display:grid;grid-template-columns:1fr 220px;background:#faf9f7;transition:border-color 0.25s ease,box-shadow 0.25s ease,transform 0.25s ease,background 0.25s ease;}
-  .rp-proj-card:hover{border-color:#A9D0CC;background:#fffdf9;box-shadow:0 10px 30px rgba(94,135,136,0.11);transform:translateY(-2px);}
-  .rp-proj-body{padding:24px 28px;}
-  .rp-proj-num {font-family: 'Cormorant Garamond', serif;font-size: 22px;color: #8EAFAA;margin: 0 0 6px;}
-  .rp-proj-title{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:500;color:#2a2a2a;margin:0 0 2px;}
-  .rp-proj-title a{color:#2a2a2a;text-decoration:none;transition:color 0.25s ease;}
-  .rp-proj-title a:hover{color:#4f7878;}
-  .rp-proj-sub{font-size:10px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:#8EAFAA;margin:0 0 14px;}
-  .rp-proj-desc{font-size:13px;line-height:1.8;color:#5a5a5a;margin:0;}
-  .rp-proj-thumb{background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;border-left:0.5px solid #edeae5;}
-  .rp-proj-thumb img{width:100%;height:100%;object-fit:cover;object-position:center center;display:block;}
-  .rp-proj-thumb.is-top-left img{object-position:top left;}
-  .rp-proj-email-note{display:inline-flex;align-items:center;gap:5px;margin-top:10px;font-size:11px;color:#5E8788;font-weight:500;letter-spacing:0.04em;background:#eef5f4;border:0.5px solid #C9DFDA;border-radius:6px;padding:5px 10px;text-decoration:none;}
-  .rp-proj-email-note:hover{background:#C9DFDA;}
-  .rp-contact-wrap{position:relative;overflow:hidden;background:linear-gradient(160deg,#F4F2EE 0%,#F4F2EE 18%,#E2ECE9 52%,#D9E2DF 100%);background-size:170% 170%;animation:base-sway 22s ease-in-out infinite;padding:72px 52px;text-align:center;}
-  .rp-contact-wrap::before,.rp-contact-wrap::after{content:'';position:absolute;inset:-42%;background-repeat:no-repeat;background-size:160% 160%,190% 190%,220% 220%;filter:blur(14px);pointer-events:none;will-change:transform,opacity,background-position;}
-  .rp-contact-wrap::before{background:linear-gradient(126deg,rgba(255,255,255,0) 8%,rgba(244,242,238,0.68) 32%,rgba(255,255,255,0) 58%),linear-gradient(250deg,rgba(143,191,190,0) 18%,rgba(143,191,190,0.26) 48%,rgba(143,191,190,0) 76%),linear-gradient(20deg,rgba(255,255,255,0) 16%,rgba(255,255,255,0.18) 48%,rgba(255,255,255,0) 78%);opacity:0.78;animation:silk-wash-a 14s ease-in-out infinite reverse;}
-  .rp-contact-wrap::after{background:linear-gradient(36deg,rgba(255,255,255,0) 12%,rgba(201,223,218,0.32) 46%,rgba(255,255,255,0) 74%),linear-gradient(300deg,rgba(244,242,238,0.46) 0%,rgba(244,242,238,0) 48%,rgba(143,191,190,0.18) 78%,rgba(143,191,190,0) 100%);opacity:0.6;animation:silk-wash-b 18s ease-in-out infinite reverse;}
-  .rp-contact-inner{position:relative;z-index:1;max-width:500px;margin:0 auto;}
-  .rp-contact-form{background:rgba(255,255,255,0.9);border:0.5px solid rgba(201,223,218,0.6);border-radius:14px;padding:36px;text-align:left;margin-top:36px;}
-  .rp-form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-bottom:13px;}
-  .rp-form-field{margin-bottom:13px;}
-  .rp-form-field label{display:block;font-size:10px;font-weight:500;letter-spacing:0.1em;text-transform:uppercase;color:#8EAFAA;margin-bottom:7px;}
-  .rp-form-field input,.rp-form-field textarea{width:100%;background:#faf9f7;border:0.5px solid #e0dbd3;border-radius:7px;padding:9px 13px;font-size:13px;color:#3a3a3a;font-family:'Inter',sans-serif;outline:none;transition:border-color 0.2s;}
-  .rp-form-field input:focus,.rp-form-field textarea:focus{border-color:#8EAFAA;}
-  .rp-form-field textarea{resize:vertical;min-height:90px;}
-  .rp-form-status{font-size:12px;margin-top:10px;text-align:center;min-height:16px;}
-  .rp-form-status.ok{color:#5E8788;}
-  .rp-form-status.err{color:#b05c4a;}
-  .rp-footer{background:#2a2a2a;padding:28px 52px;display:flex;justify-content:space-between;align-items:center;}
-  .rp-footer-copy{font-size:11px;color:rgba(255,255,255,0.35);}
-  .rp-footer-cols{display:flex;gap:40px;}
-  .rp-footer-col-label{font-size:9px;letter-spacing:0.15em;text-transform:uppercase;color:#8EAFAA;margin:0 0 4px;}
-  .rp-footer-col-val{font-size:11px;color:rgba(255,255,255,0.65);margin:0;}
-
-  .rp-footer-col-val a{color:inherit;text-decoration:none;}
-  .rp-footer-col-val a:hover{color:#C9DFDA;}
-  .rp-footer-socials{display:flex;gap:12px;align-items:center;}
-  .rp-footer-socials a{color:#8EAFAA;font-size:16px;text-decoration:none;transition:opacity 0.2s;}
-  .rp-footer-socials a:hover{opacity:0.75;}
-
-  @media (max-width: 760px){
-    html{scroll-padding-top:86px;}
-    body{padding-top:74px;}
-    .rp-nav{
-      padding:14px 18px;
-      gap:16px;
-    }
-    .rp-nav-links{
-      gap:12px;
-      flex-wrap:wrap;
-      justify-content:flex-end;
-    }
-    .rp-nav-links a{
-      font-size:10.5px;
-    }
-
-    .rp-hero{
-      display:block;
-      min-height:auto;
-    }
-    .rp-hero-left{
-      height:230px;
-    }
-    .rp-float-card{
-      position:relative;
-      left:auto;
-      top:auto;
-      transform:none;
-      width:calc(100% - 36px);
-      max-width:320px;
-      margin:-145px auto 26px;
-      padding:28px 24px;
-    }
-    .rp-avatar{
-      width:132px;
-      height:132px;
-    }
-    .rp-hero-right{
-      padding:16px 24px 54px;
-    }
-    .rp-hello{
-      font-size:56px;
-    }
-    .rp-hero-sub{
-      margin-bottom:24px;
-    }
-    .rp-hero-btns{
-      flex-wrap:wrap;
-      margin-bottom:26px;
-    }
-    .rp-hero-bio{
-      max-width:none;
-      line-height:1.75;
-    }
-
-    .rp-section{
-      padding:54px 20px;
-    }
-    .rp-h2{
-      font-size:36px;
-      margin-bottom:32px;
-    }
-    .rp-exp-header{
-      justify-content:flex-start !important;
-    }
-    .rp-job{
-      grid-template-columns:1fr;
-      gap:14px;
-      padding:22px 20px;
-    }
-    .rp-job-body ul{
-      padding-left:18px;
-    }
-    .rp-skill-grid{
-      grid-template-columns:1fr;
-    }
-
-    .rp-proj-card{
-      grid-template-columns:1fr;
-    }
-    .rp-proj-body{
-      padding:24px 22px;
-    }
-    .rp-proj-thumb{
-      height:230px;
-      border-left:0;
-      border-top:0.5px solid #edeae5;
-    }
-    .rp-proj-thumb img{
-      object-position:top left;
-    }
-
-    .rp-contact-wrap{
-      padding:54px 20px;
-    }
-    .rp-contact-form{
-      padding:26px 20px;
-      margin-top:28px;
-    }
-    .rp-form-row{
-      grid-template-columns:1fr;
-      gap:0;
-    }
-
-    .rp-footer{
-      padding:28px 20px;
-      flex-direction:column;
-      align-items:flex-start;
-      gap:20px;
-    }
-    .rp-footer-copy{
-      margin:0;
-    }
-    .rp-footer-cols{
-      width:100%;
-      gap:24px;
-      flex-wrap:wrap;
-    }
+  :root {
+    --font-serif: 'DM Serif Display', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --font-sans: 'DM Sans', 'Figtree', 'Inter', 'Avenir Next', 'Helvetica Neue', system-ui, -apple-system, sans-serif;
   }
 
-  @media (max-width: 430px){
-    .rp-nav{
-      align-items:flex-start;
-    }
-    .rp-nav-links{
-      max-width:235px;
-      row-gap:8px;
-    }
-    .rp-hero-left{
-      height:210px;
-    }
-    .rp-float-card{
-      margin-top:-128px;
-    }
-    .rp-avatar{
-      width:120px;
-      height:120px;
-    }
-    .rp-hello{
-      font-size:50px;
-    }
-    .rp-btn-solid,
-    .rp-btn-outline{
-      padding:11px 23px;
-    }
-    .rp-h2{
-      font-size:33px;
-    }
-    .rp-proj-title{
-      font-size:19px;
-    }
-    .rp-proj-thumb{
-      height:205px;
-    }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 78px; }
+  body {
+    margin: 0;
+    padding: 58px 0 0;
+    font-family: var(--font-sans);
+    color: #3a3a3a;
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
   }
 
+  /* NAV */
+  .rp-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 0.5px solid rgba(201, 223, 218, 0.65);
+    box-shadow: 0 10px 28px rgba(94, 135, 136, 0.06);
+    padding: 15px 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .rp-nav-logo {
+    font-family: var(--font-serif);
+    font-size: 23px;
+    font-weight: 400;
+    color: #2a2a2a;
+    letter-spacing: 0.02em;
+    line-height: 1;
+    text-decoration: none;
+  }
+  .rp-nav-logo span { color: #8EAFAA; }
+  .rp-nav-links { display: flex; gap: 30px; align-items: center; }
+  .rp-nav-links a {
+    font-size: 12.5px;
+    font-weight: 400;
+    color: #5a5a5a;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease;
+  }
+  .rp-nav-links a:hover { color: #5E8788; }
+
+  /* HERO */
+  .rp-hero { display: grid; grid-template-columns: 1fr 2fr; min-height: 88vh; position: relative; }
+  .rp-hero-left {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(160deg, #8FBFBE 0%, #A9D0CC 32%, #C9DFDA 68%, #D9E2DF 100%);
+    background-size: 170% 170%;
+    animation: base-sway 18s ease-in-out infinite;
+  }
+  .rp-hero-left::before, .rp-hero-left::after {
+    content: '';
+    position: absolute;
+    inset: -42%;
+    background-repeat: no-repeat;
+    background-size: 160% 160%, 190% 190%, 220% 220%;
+    filter: blur(12px);
+    pointer-events: none;
+    will-change: transform, opacity, background-position;
+  }
+  .rp-hero-left::before {
+    background:
+      linear-gradient(118deg, rgba(255,255,255,0) 4%, rgba(217,226,223,0.54) 28%, rgba(255,255,255,0) 54%),
+      linear-gradient(238deg, rgba(143,191,190,0) 12%, rgba(143,191,190,0.34) 44%, rgba(143,191,190,0) 76%),
+      linear-gradient(18deg, rgba(255,255,255,0) 20%, rgba(255,255,255,0.22) 48%, rgba(255,255,255,0) 76%);
+    opacity: 0.76;
+    animation: silk-wash-a 12s ease-in-out infinite;
+  }
+  .rp-hero-left::after {
+    background:
+      linear-gradient(32deg, rgba(255,255,255,0) 10%, rgba(201,223,218,0.38) 42%, rgba(255,255,255,0) 74%),
+      linear-gradient(305deg, rgba(169,208,204,0.36) 0%, rgba(169,208,204,0) 46%, rgba(143,191,190,0.22) 76%, rgba(143,191,190,0) 100%);
+    opacity: 0.62;
+    animation: silk-wash-b 16s ease-in-out infinite;
+  }
+  @keyframes base-sway {
+    0% { background-position: 10% 42%; }
+    30% { background-position: 70% 32%; }
+    62% { background-position: 92% 78%; }
+    100% { background-position: 10% 42%; }
+  }
+  @keyframes silk-wash-a {
+    0% { transform: translate3d(-18%,-9%,0) scale(1.03) rotate(-7deg); background-position: 8% 44%,88% 26%,30% 80%; opacity: 0.52; }
+    28% { transform: translate3d(7%,5%,0) scale(1.18) rotate(4deg); background-position: 66% 32%,30% 74%,78% 38%; opacity: 0.82; }
+    58% { transform: translate3d(17%,12%,0) scale(1.08) rotate(8deg); background-position: 94% 82%,12% 38%,44% 14%; opacity: 0.7; }
+    100% { transform: translate3d(-18%,-9%,0) scale(1.03) rotate(-7deg); background-position: 8% 44%,88% 26%,30% 80%; opacity: 0.52; }
+  }
+  @keyframes silk-wash-b {
+    0% { transform: translate3d(14%,10%,0) scale(1.13) rotate(5deg); background-position: 88% 20%,18% 78%; opacity: 0.42; }
+    38% { transform: translate3d(-11%,14%,0) scale(1.04) rotate(-5deg); background-position: 22% 72%,82% 28%; opacity: 0.68; }
+    72% { transform: translate3d(-16%,-7%,0) scale(1.16) rotate(2deg); background-position: 48% 12%,48% 90%; opacity: 0.54; }
+    100% { transform: translate3d(14%,10%,0) scale(1.13) rotate(5deg); background-position: 88% 20%,18% 78%; opacity: 0.42; }
+  }
+
+  .rp-hero-right {
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 72px 40px 72px 220px;
+  }
+
+  /* PROFILE CARD (Editorial Flip: Serif Name / Sans Location) */
+  .rp-float-card {
+    position: absolute;
+    left: calc(32% - 118px);
+    top: 50%;
+    transform: translateY(-50%);
+    background: #fff;
+    border: 0.5px solid rgba(201, 223, 218, 0.7);
+    border-radius: 14px;
+    padding: 36px 28px;
+    text-align: center;
+    width: 300px;
+    z-index: 10;
+    box-shadow: 0 8px 40px rgba(94, 135, 136, 0.13);
+  }
+  .rp-avatar {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #C9DFDA 0%, #8EAFAA 100%);
+    margin: 0 auto 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .rp-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .rp-card-name {
+    font-family: var(--font-serif);
+    font-size: 24px;
+    font-weight: 400;
+    color: #2a2a2a;
+    margin: 0 0 4px;
+    letter-spacing: 0.005em;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  .rp-card-divider {
+    width: 30px;
+    height: 1.5px;
+    background: #8EAFAA;
+    margin: 13px auto 15px;
+    border-radius: 1px;
+  }
+  .rp-card-role {
+    font-size: 10.5px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #5E8788;
+    margin: 0 0 7px;
+    font-weight: 500;
+  }
+  .rp-card-location {
+    font-family: var(--font-sans);
+    font-size: 12.5px;
+    color: #7a8a8b;
+    margin: 0 0 22px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+  .rp-card-socials { display: flex; gap: 16px; justify-content: center; }
+  .rp-card-socials a {
+    color: #8FBFBE;
+    font-size: 19px;
+    text-decoration: none;
+    opacity: 0.9;
+    transition: color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
+  }
+  .rp-card-socials a:hover { color: #5E8788; opacity: 1; transform: translateY(-1px); }
+
+  /* HERO TYPOGRAPHY AND EDITORIAL UNDERLINE ACTIONS */
+  .rp-hello {
+    font-family: var(--font-serif);
+    font-size: 84px;
+    font-weight: 400;
+    color: #1f1f1f;
+    line-height: 1.0;
+    margin: 0 0 14px;
+    letter-spacing: -0.02em;
+  }
+  .rp-hero-sub {
+    font-size: 15.5px;
+    font-weight: 400;
+    color: #6e7e7f;
+    margin: 0 0 32px;
+    line-height: 1.55;
+  }
+  .rp-hero-btns {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 34px;
+  }
+  .rp-ed-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: transparent;
+    border: none;
+    padding: 4px 0 8px;
+    font-family: var(--font-sans);
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #2a2a2a;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.25s ease;
+  }
+  .rp-ed-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1.5px;
+    background: #5E8788;
+    transform-origin: left center;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+  }
+  .rp-ed-link:hover { color: #5E8788; }
+  .rp-ed-link:hover::after { background: #2a2a2a; }
+  .rp-ed-link i {
+    font-size: 14px;
+    transition: transform 0.25s ease;
+  }
+  .rp-ed-link:hover i { transform: translateX(3px); }
+
+  .rp-ed-link.is-secondary {
+    font-weight: 500;
+    color: #5E8788;
+  }
+  .rp-ed-link.is-secondary::after {
+    height: 1px;
+    background: #B9D4CF;
+  }
+  .rp-ed-link.is-secondary:hover { color: #2a2a2a; }
+  .rp-ed-link.is-secondary:hover::after { background: #5E8788; }
+
+  .rp-ed-link:disabled { opacity: 0.55; cursor: default; }
+  .rp-ed-link:disabled:hover i { transform: none; }
+
+  .rp-hero-bio {
+    font-size: 13.5px;
+    line-height: 1.85;
+    color: #555;
+    max-width: 440px;
+    margin: 0 0 14px;
+  }
+  .rp-hero-bio:last-child { margin-bottom: 0; }
+
+  /* SECTIONS */
+  .rp-rule { height: 0.5px; background: #edeae5; }
+  .rp-section { padding: 76px 52px; max-width: 880px; margin: 0 auto; }
+  .rp-eyebrow {
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: #8EAFAA;
+    margin: 0 0 10px;
+  }
+  .rp-h2 {
+    font-family: var(--font-serif);
+    font-size: 40px;
+    font-weight: 400;
+    color: #2a2a2a;
+    margin: 0 0 38px;
+    line-height: 1.12;
+    letter-spacing: -0.01em;
+  }
+  .rp-exp-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-bottom: 22px;
+  }
+  .rp-dl-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 3px 0 7px;
+    font-family: var(--font-sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #5E8788;
+    text-decoration: none;
+    border-bottom: 1px solid #B9D4CF;
+    transition: color 0.25s ease, border-color 0.25s ease;
+  }
+  .rp-dl-link:hover { color: #2a2a2a; border-bottom-color: #5E8788; }
+  .rp-dl-link i { font-size: 13px; }
+
+  /* JOB CARDS */
+  .rp-job {
+    border: 0.5px solid #edeae5;
+    border-radius: 10px;
+    padding: 26px 28px;
+    margin-bottom: 14px;
+    background: #faf9f7;
+    display: grid;
+    grid-template-columns: 196px 1fr;
+    gap: 24px;
+  }
+  .rp-job-date {
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #8EAFAA;
+    margin: 0 0 8px;
+  }
+  .rp-job-co {
+    font-family: var(--font-serif);
+    font-size: 19px;
+    font-weight: 400;
+    color: #2a2a2a;
+    line-height: 1.22;
+    margin: 0 0 5px;
+  }
+  .rp-job-title {
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #5E8788;
+    line-height: 1.45;
+    margin: 0 0 4px;
+  }
+  .rp-job-loc {
+    font-size: 11.5px;
+    font-weight: 400;
+    color: #8a9494;
+    margin: 0;
+  }
+  .rp-job-body { font-size: 13.5px; line-height: 1.8; color: #555; }
+  .rp-job-body ul { margin: 0; padding-left: 16px; }
+  .rp-job-body li { margin-bottom: 6px; }
+  .rp-job-body li:last-child { margin-bottom: 0; }
+
+  /* SKILLS (Typographic Middot) */
+  .rp-skills-heading {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #8EAFAA;
+    margin: 44px 0 18px;
+  }
+  .rp-skill-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .rp-skill-box {
+    background: #faf9f7;
+    border: 0.5px solid #edeae5;
+    border-radius: 10px;
+    padding: 20px 22px;
+  }
+  .rp-skill-label {
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #5E8788;
+    font-weight: 600;
+    margin: 0 0 10px;
+  }
+  .rp-skill-list {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.85;
+    color: #464646;
+  }
+  .rp-dot {
+    color: #9BB8B4;
+    margin: 0 6px;
+    font-weight: 600;
+  }
+
+  /* PROJECTS */
+  .rp-proj-card {
+    border: 0.5px solid #edeae5;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 14px;
+    display: grid;
+    grid-template-columns: 1fr 220px;
+    background: #faf9f7;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease, background 0.25s ease;
+  }
+  .rp-proj-card:hover {
+    border-color: #A9D0CC;
+    background: #fffdf9;
+    box-shadow: 0 10px 30px rgba(94, 135, 136, 0.11);
+    transform: translateY(-2px);
+  }
+  .rp-proj-body { padding: 26px 28px; }
+  .rp-proj-num {
+    font-family: var(--font-serif);
+    font-size: 21px;
+    font-weight: 400;
+    color: #8EAFAA;
+    margin: 0 0 6px;
+  }
+  .rp-proj-title {
+    font-family: var(--font-serif);
+    font-size: 21px;
+    font-weight: 400;
+    color: #2a2a2a;
+    margin: 0 0 4px;
+    line-height: 1.25;
+  }
+  .rp-proj-title a { color: #2a2a2a; text-decoration: none; transition: color 0.25s ease; }
+  .rp-proj-title a:hover { color: #4f7878; }
+  .rp-proj-sub {
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+    color: #8EAFAA;
+    margin: 0 0 14px;
+  }
+  .rp-proj-desc { font-size: 13.5px; line-height: 1.8; color: #555; margin: 0; }
+  .rp-proj-thumb {
+    background: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-left: 0.5px solid #edeae5;
+  }
+  .rp-proj-thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center center; display: block; }
+  .rp-proj-thumb.is-top-left img { object-position: top left; }
+  .rp-proj-email-note {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 14px;
+    padding-bottom: 4px;
+    font-size: 11.5px;
+    color: #5E8788;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid #B9D4CF;
+    text-decoration: none;
+    transition: color 0.2s ease, border-color 0.2s ease;
+  }
+  .rp-proj-email-note:hover { color: #2a2a2a; border-bottom-color: #5E8788; }
+
+  /* CONTACT */
+  .rp-contact-wrap {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(160deg, #F4F2EE 0%, #F4F2EE 18%, #E2ECE9 52%, #D9E2DF 100%);
+    background-size: 170% 170%;
+    animation: base-sway 22s ease-in-out infinite;
+    padding: 76px 52px;
+    text-align: center;
+  }
+  .rp-contact-wrap::before, .rp-contact-wrap::after {
+    content: '';
+    position: absolute;
+    inset: -42%;
+    background-repeat: no-repeat;
+    background-size: 160% 160%, 190% 190%, 220% 220%;
+    filter: blur(14px);
+    pointer-events: none;
+    will-change: transform, opacity, background-position;
+  }
+  .rp-contact-wrap::before {
+    background:
+      linear-gradient(126deg, rgba(255,255,255,0) 8%, rgba(244,242,238,0.68) 32%, rgba(255,255,255,0) 58%),
+      linear-gradient(250deg, rgba(143,191,190,0) 18%, rgba(143,191,190,0.26) 48%, rgba(143,191,190,0) 76%),
+      linear-gradient(20deg, rgba(255,255,255,0) 16%, rgba(255,255,255,0.18) 48%, rgba(255,255,255,0) 78%);
+    opacity: 0.78;
+    animation: silk-wash-a 14s ease-in-out infinite reverse;
+  }
+  .rp-contact-wrap::after {
+    background:
+      linear-gradient(36deg, rgba(255,255,255,0) 12%, rgba(201,223,218,0.32) 46%, rgba(255,255,255,0) 74%),
+      linear-gradient(300deg, rgba(244,242,238,0.46) 0%, rgba(244,242,238,0) 48%, rgba(143,191,190,0.18) 78%, rgba(143,191,190,0) 100%);
+    opacity: 0.6;
+    animation: silk-wash-b 18s ease-in-out infinite reverse;
+  }
+  .rp-contact-inner { position: relative; z-index: 1; max-width: 500px; margin: 0 auto; }
+  .rp-contact-card {
+    background: rgba(255, 255, 255, 0.92);
+    border: 0.5px solid rgba(201, 223, 218, 0.65);
+    border-radius: 14px;
+    padding: 38px 36px;
+    text-align: left;
+    margin-top: 34px;
+  }
+  .rp-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; margin-bottom: 13px; }
+  .rp-form-field { margin-bottom: 14px; }
+  .rp-form-field label {
+    display: block;
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #7c9f9a;
+    margin-bottom: 7px;
+  }
+  .rp-form-field input, .rp-form-field textarea {
+    width: 100%;
+    background: #faf9f7;
+    border: 0.5px solid #e0dbd3;
+    border-radius: 6px;
+    padding: 10px 13px;
+    font-size: 13.5px;
+    color: #3a3a3a;
+    font-family: var(--font-sans);
+    outline: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+  }
+  .rp-form-field input:focus, .rp-form-field textarea:focus {
+    border-color: #8EAFAA;
+    background: #fff;
+  }
+  .rp-form-field textarea { resize: vertical; min-height: 94px; }
+  .rp-form-actions {
+    margin-top: 22px;
+    display: flex;
+    justify-content: center;
+  }
+  .rp-form-status {
+    font-size: 12.5px;
+    margin: 12px 0 0;
+    text-align: center;
+    min-height: 16px;
+  }
+  .rp-form-status.err { color: #b05c4a; }
+
+  /* CARD SWAP CONFIRMATION */
+  .rp-form-success {
+    display: none;
+    text-align: center;
+    padding: 26px 12px 18px;
+    animation: fade-in-up 0.35s ease;
+  }
+  .rp-form-success.is-visible { display: block; }
+  .rp-success-mark {
+    width: 44px;
+    height: 44px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    border: 1px solid #C9DFDA;
+    background: #f4f9f8;
+    color: #5E8788;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+  }
+  .rp-success-title {
+    font-family: var(--font-serif);
+    font-size: 30px;
+    font-weight: 400;
+    color: #2a2a2a;
+    margin: 0 0 10px;
+    line-height: 1.15;
+  }
+  .rp-success-copy {
+    font-size: 13.5px;
+    line-height: 1.75;
+    color: #5a5a5a;
+    margin: 0 auto 28px;
+    max-width: 340px;
+  }
+  @keyframes fade-in-up {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* FOOTER */
+  .rp-footer {
+    background: #2a2a2a;
+    padding: 30px 52px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .rp-footer-copy { font-size: 11.5px; color: rgba(255, 255, 255, 0.4); }
+  .rp-footer-cols { display: flex; gap: 40px; }
+  .rp-footer-col-label {
+    font-size: 9.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: #8EAFAA;
+    margin: 0 0 4px;
+  }
+  .rp-footer-col-val { font-size: 11.5px; color: rgba(255, 255, 255, 0.7); margin: 0; }
+  .rp-footer-col-val a { color: inherit; text-decoration: none; }
+  .rp-footer-col-val a:hover { color: #C9DFDA; }
+  .rp-footer-socials { display: flex; gap: 12px; align-items: center; }
+  .rp-footer-socials a { color: #8EAFAA; font-size: 16px; text-decoration: none; transition: opacity 0.2s; }
+  .rp-footer-socials a:hover { opacity: 0.75; }
+
+  @media (max-width: 760px) {
+    html { scroll-padding-top: 86px; }
+    body { padding-top: 70px; }
+    .rp-nav { padding: 14px 18px; gap: 16px; }
+    .rp-nav-logo { font-size: 21px; }
+    .rp-nav-links { gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
+    .rp-nav-links a { font-size: 11.5px; }
+
+    .rp-hero { display: block; min-height: auto; }
+    .rp-hero-left { height: 230px; }
+    .rp-float-card {
+      position: relative;
+      left: auto;
+      top: auto;
+      transform: none;
+      width: calc(100% - 36px);
+      max-width: 320px;
+      margin: -145px auto 26px;
+      padding: 28px 24px;
+    }
+    .rp-avatar { width: 132px; height: 132px; }
+    .rp-hero-right { padding: 16px 24px 54px; }
+    .rp-hello { font-size: 58px; }
+    .rp-hero-sub { margin-bottom: 24px; }
+    .rp-hero-btns { gap: 24px; flex-wrap: wrap; margin-bottom: 26px; }
+    .rp-hero-bio { max-width: none; line-height: 1.75; }
+
+    .rp-section { padding: 54px 20px; }
+    .rp-h2 { font-size: 35px; margin-bottom: 28px; }
+    .rp-exp-header { justify-content: flex-start; }
+    .rp-job { grid-template-columns: 1fr; gap: 14px; padding: 22px 20px; }
+    .rp-job-body ul { padding-left: 18px; }
+    .rp-skill-grid { grid-template-columns: 1fr; }
+
+    .rp-proj-card { grid-template-columns: 1fr; }
+    .rp-proj-body { padding: 24px 22px; }
+    .rp-proj-thumb { height: 230px; border-left: 0; border-top: 0.5px solid #edeae5; }
+    .rp-proj-thumb img { object-position: top left; }
+
+    .rp-contact-wrap { padding: 54px 20px; }
+    .rp-contact-card { padding: 28px 20px; margin-top: 28px; }
+    .rp-form-row { grid-template-columns: 1fr; gap: 0; }
+
+    .rp-footer { padding: 28px 20px; flex-direction: column; align-items: flex-start; gap: 20px; }
+    .rp-footer-copy { margin: 0; }
+    .rp-footer-cols { width: 100%; gap: 24px; flex-wrap: wrap; }
+  }
+
+  @media (max-width: 430px) {
+    .rp-nav { align-items: center; }
+    .rp-nav-links { max-width: 240px; row-gap: 8px; }
+    .rp-hero-left { height: 210px; }
+    .rp-float-card { margin-top: -128px; }
+    .rp-avatar { width: 120px; height: 120px; }
+    .rp-hello { font-size: 52px; }
+    .rp-h2 { font-size: 32px; }
+    .rp-proj-title { font-size: 20px; }
+    .rp-proj-thumb { height: 205px; }
+  }
 </style>
 </head>
 <body>
 
 <nav class="rp-nav">
-  <span class="rp-nav-logo">PK<span>.</span></span>
+  <a class="rp-nav-logo" href="#rp-about">PK<span>.</span></a>
   <div class="rp-nav-links">
-    <a onclick="document.getElementById('rp-about').scrollIntoView({behavior:'smooth'})">About me</a>
-    <a onclick="document.getElementById('rp-resume').scrollIntoView({behavior:'smooth'})">Resume</a>
-    <a onclick="document.getElementById('rp-projects').scrollIntoView({behavior:'smooth'})">Projects</a>
-    <a onclick="document.getElementById('rp-contact').scrollIntoView({behavior:'smooth'})">Contact</a>
+    <a href="#rp-about">About me</a>
+    <a href="#rp-resume">Resume</a>
+    <a href="#rp-projects">Projects</a>
+    <a href="#rp-contact">Contact</a>
   </div>
 </nav>
 
@@ -291,14 +715,14 @@
       <a href="mailto:paulinekwok@live.com" aria-label="Email"><i class="ti ti-mail"></i></a>
     </div>
   </div>
- <div class="rp-hero-right">
+  <div class="rp-hero-right">
     <p class="rp-hello">Hello.</p>
     <p class="rp-hero-sub">I narrate the story behind complex data to guide better decisions.</p>
     <div class="rp-hero-btns">
-      <button class="rp-btn-solid" onclick="document.getElementById('rp-resume').scrollIntoView({behavior:'smooth'})">Resume</button>
-      <button class="rp-btn-outline" onclick="document.getElementById('rp-projects').scrollIntoView({behavior:'smooth'})">Projects</button>
+      <a class="rp-ed-link" href="#rp-resume">Resume <i class="ti ti-arrow-right"></i></a>
+      <a class="rp-ed-link is-secondary" href="#rp-projects">Projects <i class="ti ti-arrow-right"></i></a>
     </div>
-    <p class="rp-hero-bio">Most of my work begins with a business question that sounds simple and a dataset that is anything but. I build reporting systems, dashboards, and data models that help teams see what is happening, understand why it matters, and determine what to do next.</p> 
+    <p class="rp-hero-bio">Most of my work begins with a business question that sounds simple and a dataset that is anything but. I build reporting systems, dashboards, and data models that help teams see what is happening, understand why it matters, and determine what to do next.</p>
     <p class="rp-hero-bio">My background spans hospitality, AdTech, SaaS, and design. Experience in each field has helped shape how I structure information, surface the signal, and make analytics easier for teams to trust and use.</p>
   </div>
 </div>
@@ -309,12 +733,17 @@
 <div id="rp-resume" class="rp-section">
   <div class="rp-eyebrow">Work history</div>
   <h2 class="rp-h2">Relevant Professional Experiences</h2>
-  <div class="rp-exp-header" style="justify-content:flex-end;">
-    <a class="rp-dl-btn" href="resume/pauline-kwok-resume.pdf" target="_blank" rel="noopener" style="text-decoration:none;"><i class="ti ti-download" style="font-size:12px;"></i> Download Full Resume</a>
+  <div class="rp-exp-header">
+    <a class="rp-dl-link" href="resume/pauline-kwok-resume.pdf" target="_blank" rel="noopener"><i class="ti ti-download"></i> Download Full Resume</a>
   </div>
 
   <div class="rp-job">
-    <div><p class="rp-job-date">Oct 2025 to present</p><p class="rp-job-title">Analytics Manager, Revenue Operations</p><p class="rp-job-co">Grafana Labs</p><p class="rp-job-loc">Remote</p></div>
+    <div>
+      <p class="rp-job-date">Oct 2025 to present</p>
+      <p class="rp-job-co">Grafana Labs</p>
+      <p class="rp-job-title">Analytics Manager, Revenue Operations</p>
+      <p class="rp-job-loc">Remote</p>
+    </div>
     <div class="rp-job-body"><ul>
       <li>Shape scalable analytics, reporting systems, and data models with GTM, RevOps, and Finance to improve visibility into pipeline health, rep performance, and revenue growth.</li>
       <li>Develop GTM dashboards across Salesforce, BigQuery, dbt, and Grafana for pipeline, quota, and campaign influence reporting.</li>
@@ -323,7 +752,12 @@
   </div>
 
   <div class="rp-job">
-    <div><p class="rp-job-date">Jan 2025 to Oct 2025</p><p class="rp-job-title">Reporting Architecture Analyst</p><p class="rp-job-co">StackAdapt Inc</p><p class="rp-job-loc">Remote</p></div>
+    <div>
+      <p class="rp-job-date">Jan 2025 to Oct 2025</p>
+      <p class="rp-job-co">StackAdapt Inc</p>
+      <p class="rp-job-title">Reporting Architecture Analyst</p>
+      <p class="rp-job-loc">Remote</p>
+    </div>
     <div class="rp-job-body"><ul>
       <li>Oversaw enterprise reporting and analytics across Marketing, RevOps, and Product, combining dashboard delivery, KPI governance, data validation, and enablement.</li>
       <li>Directed Tableau and ThoughtSpot reporting initiatives supporting campaign performance, product usage, and GTM strategy.</li>
@@ -332,7 +766,12 @@
   </div>
 
   <div class="rp-job">
-    <div><p class="rp-job-date">Sep 2021 to Jan 2025</p><p class="rp-job-title">Reporting Specialist</p><p class="rp-job-co">StackAdapt Inc</p><p class="rp-job-loc">Remote</p></div>
+    <div>
+      <p class="rp-job-date">Sep 2021 to Jan 2025</p>
+      <p class="rp-job-co">StackAdapt Inc</p>
+      <p class="rp-job-title">Reporting Specialist</p>
+      <p class="rp-job-loc">Remote</p>
+    </div>
     <div class="rp-job-body"><ul>
       <li>Automated client-facing Tableau dashboards for pacing, ROI, reach and frequency, and geographic performance across programmatic campaigns.</li>
       <li>Engineered SQL workflows across Snowflake, Redshift, and MySQL to extract, reconcile, and validate marketing performance data.</li>
@@ -341,7 +780,12 @@
   </div>
 
   <div class="rp-job">
-    <div><p class="rp-job-date">Aug 2022 to Jan 2024</p><p class="rp-job-title">Project Manager</p><p class="rp-job-co">Sockrates Worldwide LLC</p><p class="rp-job-loc">Remote</p></div>
+    <div>
+      <p class="rp-job-date">Aug 2022 to Jan 2024</p>
+      <p class="rp-job-co">Sockrates Worldwide LLC</p>
+      <p class="rp-job-title">Project Manager</p>
+      <p class="rp-job-loc">Remote</p>
+    </div>
     <div class="rp-job-body"><ul>
       <li>Coordinated global e-commerce and marketing projects across three continents, aligning clients, designers, manufacturers, and vendors to deliver on time and within scope.</li>
       <li>Introduced Salesforce reporting to improve visibility into client activity, project status, and performance metrics.</li>
@@ -349,7 +793,12 @@
   </div>
 
   <div class="rp-job" style="margin-bottom:0;">
-    <div><p class="rp-job-date">Oct 2018 to Jan 2021</p><p class="rp-job-title">Rate and Pricing Analyst</p><p class="rp-job-co">Four Seasons Hotels and Resorts</p><p class="rp-job-loc">Toronto</p></div>
+    <div>
+      <p class="rp-job-date">Oct 2018 to Jan 2021</p>
+      <p class="rp-job-co">Four Seasons Hotels and Resorts</p>
+      <p class="rp-job-title">Rate and Pricing Analyst</p>
+      <p class="rp-job-loc">Toronto</p>
+    </div>
     <div class="rp-job-body"><ul>
       <li>Governed global rate and distribution reporting across 120+ properties, improving pricing accuracy, channel performance, and brand compliance.</li>
       <li>Spearheaded the worldwide implementation of RateGain, replacing manual rate audits with a centralized digital monitoring platform.</li>
@@ -357,11 +806,20 @@
     </ul></div>
   </div>
 
-  <h3 style="font-size:13px;font-weight:500;color:#3a3a3a;margin:40px 0 18px;">Skills and tools</h3>
+  <h3 class="rp-skills-heading">Skills and tools</h3>
   <div class="rp-skill-grid">
-    <div class="rp-skill-box"><p class="rp-skill-label">Analytics and BI</p><span class="rp-pill">Tableau</span><span class="rp-pill">Grafana</span><span class="rp-pill">Power BI</span><span class="rp-pill">ThoughtSpot</span></div>
-    <div class="rp-skill-box"><p class="rp-skill-label">Data and SQL</p><span class="rp-pill">BigQuery</span><span class="rp-pill">Snowflake</span><span class="rp-pill">dbt</span><span class="rp-pill">Redshift</span></div>
-    <div class="rp-skill-box"><p class="rp-skill-label">Strategy</p><span class="rp-pill">GTM reporting</span><span class="rp-pill">RevOps</span><span class="rp-pill">KPI frameworks</span><span class="rp-pill">Enablement</span></div>
+    <div class="rp-skill-box">
+      <p class="rp-skill-label">Analytics and BI</p>
+      <p class="rp-skill-list">Tableau<span class="rp-dot" aria-hidden="true">&middot;</span>Grafana<span class="rp-dot" aria-hidden="true">&middot;</span>Power BI<span class="rp-dot" aria-hidden="true">&middot;</span>ThoughtSpot</p>
+    </div>
+    <div class="rp-skill-box">
+      <p class="rp-skill-label">Data and SQL</p>
+      <p class="rp-skill-list">BigQuery<span class="rp-dot" aria-hidden="true">&middot;</span>Snowflake<span class="rp-dot" aria-hidden="true">&middot;</span>dbt<span class="rp-dot" aria-hidden="true">&middot;</span>Redshift</p>
+    </div>
+    <div class="rp-skill-box">
+      <p class="rp-skill-label">Strategy</p>
+      <p class="rp-skill-list">GTM reporting<span class="rp-dot" aria-hidden="true">&middot;</span>RevOps<span class="rp-dot" aria-hidden="true">&middot;</span>KPI frameworks<span class="rp-dot" aria-hidden="true">&middot;</span>Enablement</p>
+    </div>
   </div>
 </div>
 
@@ -412,9 +870,9 @@
     <div class="rp-proj-body">
       <p class="rp-proj-num">04</p>
       <p class="rp-proj-title"><a href="https://1drv.ms/b/c/3b6dfa6dd0219d85/Eez5UMRKXYtGgRVU1ApjG0kB_7_GzMMxfFITWupsOdAnCg?e=DP1BdQ" target="_blank" rel="noopener">Navaya Hotels and Resorts <i class="ti ti-external-link" style="font-size:13px;vertical-align:-1px;"></i></a></p>
-      <p class="rp-proj-sub">Power BI — Export PDF Sample</p>
+      <p class="rp-proj-sub">Power BI &middot; Export PDF Sample</p>
       <p class="rp-proj-desc">A hospitality analytics dashboard built in Power BI covering booking patterns, revenue insights, guest segmentation by loyalty tier, and booking status analysis for a Singapore property. Designed to support data-driven decision-making across revenue management, marketing, and operations.</p>
-      <a href="mailto:paulinekwok@live.com?subject=Navaya%20PBIX%20File%20Request" class="rp-proj-email-note"><i class="ti ti-mail" style="font-size:12px;"></i> Email me to request the PBIX file</a>
+      <a href="mailto:paulinekwok@live.com?subject=Navaya%20PBIX%20File%20Request" class="rp-proj-email-note"><i class="ti ti-mail" style="font-size:13px;"></i> Email me to request the PBIX file</a>
     </div>
     <a class="rp-proj-thumb" href="https://1drv.ms/b/c/3b6dfa6dd0219d85/Eez5UMRKXYtGgRVU1ApjG0kB_7_GzMMxfFITWupsOdAnCg?e=DP1BdQ" target="_blank" rel="noopener" aria-label="Open Navaya Hotels and Resorts dashboard">
       <img src="assets/Navaya.png" alt="Navaya Hotels Power BI dashboard">
@@ -437,20 +895,31 @@
 <!-- CONTACT -->
 <div id="rp-contact" class="rp-contact-wrap">
   <div class="rp-contact-inner">
-    <div class="rp-eyebrow" style="justify-content:center;">Get in touch</div>
+    <div class="rp-eyebrow">Get in touch</div>
     <h2 class="rp-h2" style="margin-bottom:0;">Let's talk.</h2>
-    <form class="rp-contact-form" id="rp-form" action="https://formspree.io/f/xvzjbggj" method="POST">
-      <div class="rp-form-row">
-        <div class="rp-form-field"><label>First name</label><input type="text" name="first_name" placeholder="Jane" required></div>
-        <div class="rp-form-field"><label>Last name</label><input type="text" name="last_name" placeholder="Smith" required></div>
+    <div class="rp-contact-card">
+      <form id="rp-form" action="https://formspree.io/f/xvzjbggj" method="POST">
+        <div class="rp-form-row">
+          <div class="rp-form-field"><label for="rp-first-name">First name</label><input id="rp-first-name" type="text" name="first_name" placeholder="Jane" required></div>
+          <div class="rp-form-field"><label for="rp-last-name">Last name</label><input id="rp-last-name" type="text" name="last_name" placeholder="Smith" required></div>
+        </div>
+        <div class="rp-form-field"><label for="rp-email">Email</label><input id="rp-email" type="email" name="email" placeholder="jane@company.com" required></div>
+        <div class="rp-form-field"><label for="rp-subject">Subject</label><input id="rp-subject" type="text" name="subject" placeholder="Collaboration, opportunity, or just saying hi" required></div>
+        <div class="rp-form-field"><label for="rp-message">Message</label><textarea id="rp-message" name="message" placeholder="Tell me a little about what you have in mind." required></textarea></div>
+        <input type="hidden" name="_subject" value="New message from paulinekwok.com">
+        <div class="rp-form-actions">
+          <button class="rp-ed-link" type="submit" id="rp-form-btn">Say hello <i class="ti ti-arrow-right"></i></button>
+        </div>
+        <p class="rp-form-status" id="rp-form-status" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="rp-form-success" id="rp-form-success" aria-live="polite">
+        <div class="rp-success-mark"><i class="ti ti-check"></i></div>
+        <p class="rp-success-title">Message received.</p>
+        <p class="rp-success-copy" id="rp-success-copy">Thanks for reaching out. I've got your note and will get back to you soon.</p>
+        <button type="button" class="rp-ed-link is-secondary" id="rp-form-reset">Send another note</button>
       </div>
-      <div class="rp-form-field"><label>Email</label><input type="email" name="email" placeholder="jane@company.com" required></div>
-      <div class="rp-form-field"><label>Subject</label><input type="text" name="subject" placeholder="Collaboration, opportunity, or just saying hi" required></div>
-      <div class="rp-form-field"><label>Message</label><textarea name="message" placeholder="Tell me a little about what you have in mind." required></textarea></div>
-      <input type="hidden" name="_subject" value="New message from paulinekwok.com">
-      <button class="rp-btn-solid" type="submit" id="rp-form-btn" style="width:100%;">Send message</button>
-      <p class="rp-form-status" id="rp-form-status"></p>
-    </form>
+    </div>
   </div>
 </div>
 
@@ -484,13 +953,21 @@
   var form = document.getElementById('rp-form');
   var btn = document.getElementById('rp-form-btn');
   var status = document.getElementById('rp-form-status');
+  var successBox = document.getElementById('rp-form-success');
+  var successCopy = document.getElementById('rp-success-copy');
+  var resetBtn = document.getElementById('rp-form-reset');
   if (!form) return;
+
   form.addEventListener('submit', function(e) {
     e.preventDefault();
+    var firstNameInput = form.querySelector('input[name="first_name"]');
+    var firstName = firstNameInput ? firstNameInput.value.trim() : '';
+
     btn.disabled = true;
-    btn.textContent = 'Sending...';
+    btn.innerHTML = 'Sending...';
     status.textContent = '';
     status.className = 'rp-form-status';
+
     var data = new FormData(form);
     fetch(form.action, {
       method: 'POST',
@@ -498,12 +975,19 @@
       headers: { 'Accept': 'application/json' }
     }).then(function(response) {
       if (response.ok) {
-        status.textContent = "Thanks! Your message has been sent.";
-        status.className = 'rp-form-status ok';
+        if (successCopy) {
+          successCopy.textContent = firstName
+            ? 'Thanks for reaching out, ' + firstName + ". I've got your note and will get back to you soon."
+            : "Thanks for reaching out. I've got your note and will get back to you soon.";
+        }
         form.reset();
+        form.style.display = 'none';
+        if (successBox) successBox.classList.add('is-visible');
       } else {
         return response.json().then(function(data) {
-          var msg = (data && data.errors) ? data.errors.map(function(e){return e.message;}).join(', ') : 'Something went wrong. Please try again or email me directly.';
+          var msg = (data && data.errors)
+            ? data.errors.map(function(err) { return err.message; }).join(', ')
+            : 'Something went wrong. Please try again or email me directly.';
           status.textContent = msg;
           status.className = 'rp-form-status err';
         });
@@ -513,9 +997,18 @@
       status.className = 'rp-form-status err';
     }).finally(function() {
       btn.disabled = false;
-      btn.textContent = 'Send message';
+      btn.innerHTML = 'Say hello <i class="ti ti-arrow-right"></i>';
     });
   });
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function() {
+      if (successBox) successBox.classList.remove('is-visible');
+      form.style.display = '';
+      status.textContent = '';
+      status.className = 'rp-form-status';
+    });
+  }
 })();
 </script>
 </body>
