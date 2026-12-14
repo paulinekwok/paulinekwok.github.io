@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Pauline Kwok { Data Strategist &amp; Storyteller }</title>
+<link rel="icon" type="image/png" href="assets/pauline-kwok-hybrid-teal.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
@@ -43,21 +44,27 @@
     -webkit-backdrop-filter: blur(18px);
     border-bottom: 0.5px solid rgba(201, 223, 218, 0.65);
     box-shadow: 0 10px 28px rgba(94, 135, 136, 0.06);
-    padding: 15px 48px;
+    padding: 11px 48px;
     display: flex;
     align-items: center;
     justify-content: space-between;
   }
   .rp-nav-logo {
-    font-family: var(--font-serif);
-    font-size: 23px;
-    font-weight: 400;
-    color: var(--ink);
-    letter-spacing: 0.02em;
-    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    line-height: 0;
     text-decoration: none;
+    transition: opacity 0.22s ease, transform 0.22s ease;
   }
-  .rp-nav-logo span { color: var(--teal-soft); }
+  .rp-nav-logo:hover {
+    opacity: 0.78;
+    transform: translateY(-1px);
+  }
+  .rp-nav-logo img {
+    height: 36px;
+    width: auto;
+    display: block;
+  }
   .rp-nav-links { display: flex; gap: 30px; align-items: center; }
   .rp-nav-links a {
     font-size: 12.5px;
@@ -647,7 +654,7 @@
 
   /* TABLET & SPLIT-SCREEN LAPTOP */
   @media (max-width: 920px) {
-    .rp-nav { padding: 15px 28px; }
+    .rp-nav { padding: 11px 28px; }
     .rp-hero { display: block; min-height: auto; }
     .rp-hero-left { height: 240px; }
     .rp-float-card {
@@ -672,9 +679,9 @@
 
   @media (max-width: 760px) {
     html { scroll-padding-top: 86px; }
-    body { padding-top: 70px; }
-    .rp-nav { padding: 14px 18px; gap: 16px; }
-    .rp-nav-logo { font-size: 21px; }
+    body { padding-top: 56px; }
+    .rp-nav { padding: 11px 18px; gap: 16px; }
+    .rp-nav-logo img { height: 32px; }
     .rp-nav-links { gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
     .rp-nav-links a { font-size: 11.5px; }
 
@@ -718,7 +725,9 @@
   }
 
   @media (max-width: 430px) {
+    body { padding-top: 66px; }
     .rp-nav { align-items: center; }
+    .rp-nav-logo img { height: 30px; }
     .rp-nav-links { max-width: 240px; row-gap: 8px; }
     .rp-hero-left { height: 210px; }
     .rp-float-card { margin-top: -128px; }
@@ -734,7 +743,7 @@
 <body>
 
 <nav class="rp-nav">
-  <a class="rp-nav-logo" href="#rp-about">PK<span>.</span></a>
+  <a class="rp-nav-logo" href="#rp-about" aria-label="Pauline Kwok, back to top"><img src="assets/pauline-kwok-hybrid-teal.png" alt="Pauline Kwok monogram" width="600" height="487"></a>
   <div class="rp-nav-links">
     <a href="#rp-about">About me</a>
     <a href="#rp-resume">Resume</a>
