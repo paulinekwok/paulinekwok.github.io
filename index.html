@@ -633,6 +633,43 @@
   .rp-footer-socials a { color: #9EC0BC; font-size: 16px; text-decoration: none; transition: opacity 0.2s; }
   .rp-footer-socials a:hover { opacity: 0.75; }
 
+  /* COMPACT DESKTOP / LANDSCAPE TABLET */
+  @media (max-width: 1080px) {
+    .rp-float-card {
+      left: calc(32% - 120px);
+      width: 274px;
+      padding: 32px 24px;
+    }
+    .rp-avatar { width: 142px; height: 142px; }
+    .rp-hero-right { padding: 64px 36px 64px 176px; }
+    .rp-hello { font-size: 72px; }
+  }
+
+  /* TABLET & SPLIT-SCREEN LAPTOP */
+  @media (max-width: 920px) {
+    .rp-nav { padding: 15px 28px; }
+    .rp-hero { display: block; min-height: auto; }
+    .rp-hero-left { height: 240px; }
+    .rp-float-card {
+      position: relative;
+      left: auto;
+      top: auto;
+      transform: none;
+      width: 310px;
+      max-width: calc(100% - 40px);
+      margin: -150px auto 28px;
+      padding: 32px 26px;
+    }
+    .rp-avatar { width: 144px; height: 144px; }
+    .rp-hero-right {
+      max-width: 560px;
+      margin: 0 auto;
+      padding: 16px 28px 60px;
+    }
+    .rp-hello { font-size: 66px; }
+    .rp-hero-bio { max-width: none; }
+  }
+
   @media (max-width: 760px) {
     html { scroll-padding-top: 86px; }
     body { padding-top: 70px; }
@@ -641,24 +678,23 @@
     .rp-nav-links { gap: 14px; flex-wrap: wrap; justify-content: flex-end; }
     .rp-nav-links a { font-size: 11.5px; }
 
-    .rp-hero { display: block; min-height: auto; }
     .rp-hero-left { height: 230px; }
     .rp-float-card {
-      position: relative;
-      left: auto;
-      top: auto;
-      transform: none;
       width: calc(100% - 36px);
       max-width: 320px;
       margin: -145px auto 26px;
       padding: 28px 24px;
     }
     .rp-avatar { width: 132px; height: 132px; }
-    .rp-hero-right { padding: 16px 24px 54px; }
+    .rp-hero-right {
+      max-width: none;
+      margin: 0;
+      padding: 16px 24px 54px;
+    }
     .rp-hello { font-size: 58px; }
     .rp-hero-sub { margin-bottom: 24px; }
     .rp-hero-btns { gap: 22px; flex-wrap: wrap; margin-bottom: 26px; }
-    .rp-hero-bio { max-width: none; line-height: 1.75; }
+    .rp-hero-bio { line-height: 1.75; }
 
     .rp-section { padding: 54px 20px; }
     .rp-h2 { font-size: 35px; margin-bottom: 28px; }
@@ -761,7 +797,7 @@
   <div class="rp-job">
     <div>
       <p class="rp-job-date">Jan 2025 to Oct 2025</p>
-      <p class="rp-job-co">StackAdapt Inc</p>
+      <p class="rp-job-co">StackAdapt Inc.</p>
       <p class="rp-job-title">Reporting Architecture Analyst</p>
       <p class="rp-job-loc">Remote</p>
     </div>
@@ -775,7 +811,7 @@
   <div class="rp-job">
     <div>
       <p class="rp-job-date">Sep 2021 to Jan 2025</p>
-      <p class="rp-job-co">StackAdapt Inc</p>
+      <p class="rp-job-co">StackAdapt Inc.</p>
       <p class="rp-job-title">Reporting Specialist</p>
       <p class="rp-job-loc">Remote</p>
     </div>
@@ -841,7 +877,7 @@
     <div class="rp-proj-body">
       <p class="rp-proj-num">01</p>
       <p class="rp-proj-title"><a href="https://public.tableau.com/app/profile/pauline.kwok/viz/Omvue/OmvueDashboard" target="_blank" rel="noopener">Demo-to-Close Funnel (B2B SaaS) <i class="ti ti-external-link" style="font-size:13px;vertical-align:-1px;"></i></a></p>
-      <p class="rp-proj-sub">Sample Tableau Dashboard</p>
+      <p class="rp-proj-sub">Tableau &middot; B2B SaaS Funnel</p>
       <p class="rp-proj-desc">A performance dashboard built in Tableau to track how effectively product demos convert into closed-won deals. The dashboard highlights drop-off points, conversion rates, and time-to-close trends across the B2B sales funnel. Designed for marketing and revenue teams to optimize lead handling and improve pipeline visibility.</p>
     </div>
     <a class="rp-proj-thumb" href="https://public.tableau.com/app/profile/pauline.kwok/viz/Omvue/OmvueDashboard" target="_blank" rel="noopener" aria-label="Open Demo-to-Close Funnel dashboard">
@@ -853,7 +889,7 @@
     <div class="rp-proj-body">
       <p class="rp-proj-num">02</p>
       <p class="rp-proj-title"><a href="https://drive.google.com/file/d/1nVZ-kdf9BAyodx_hX8hQYeJOitIwX7ak/view" target="_blank" rel="noopener">Company Health and Workforce Overview <i class="ti ti-external-link" style="font-size:13px;vertical-align:-1px;"></i></a></p>
-      <p class="rp-proj-sub">Sample ThoughtSpot Dashboard</p>
+      <p class="rp-proj-sub">ThoughtSpot &middot; Workforce &amp; Licensing</p>
       <p class="rp-proj-desc">A company health and workforce dashboard built in ThoughtSpot to support staffing decisions, license cleanup, and workforce planning across brands and locations. Focused on surfacing operational gaps, adoption trends, and QA opportunities with a self-serve, cross-functional audience in mind.</p>
     </div>
     <a class="rp-proj-thumb is-top-left" href="https://drive.google.com/file/d/1nVZ-kdf9BAyodx_hX8hQYeJOitIwX7ak/view" target="_blank" rel="noopener" aria-label="Open Company Health and Workforce Overview dashboard">
@@ -865,7 +901,7 @@
     <div class="rp-proj-body">
       <p class="rp-proj-num">03</p>
       <p class="rp-proj-title"><a href="https://datastudio.google.com/u/0/reporting/d1b2b09f-7a4b-401a-a083-7255ba2357d4" target="_blank" rel="noopener">Advertising Performance for Travel <i class="ti ti-external-link" style="font-size:13px;vertical-align:-1px;"></i></a></p>
-      <p class="rp-proj-sub">Sample Looker Studio Dashboard</p>
+      <p class="rp-proj-sub">Looker Studio &middot; Travel Paid Media</p>
       <p class="rp-proj-desc">Dashboard analyzing travel campaign performance (ROAS, CPB, CTR) across six advertisers, identifying top performers (324% ROAS) and optimization opportunities through comparative analysis and visualization.</p>
     </div>
     <a class="rp-proj-thumb" href="https://datastudio.google.com/u/0/reporting/d1b2b09f-7a4b-401a-a083-7255ba2357d4" target="_blank" rel="noopener" aria-label="Open Advertising Performance for Travel dashboard">
@@ -877,7 +913,7 @@
     <div class="rp-proj-body">
       <p class="rp-proj-num">04</p>
       <p class="rp-proj-title"><a href="https://1drv.ms/b/c/3b6dfa6dd0219d85/Eez5UMRKXYtGgRVU1ApjG0kB_7_GzMMxfFITWupsOdAnCg?e=DP1BdQ" target="_blank" rel="noopener">Navaya Hotels and Resorts <i class="ti ti-external-link" style="font-size:13px;vertical-align:-1px;"></i></a></p>
-      <p class="rp-proj-sub">Power BI &middot; Export PDF Sample</p>
+      <p class="rp-proj-sub">Power BI &middot; Hospitality Revenue (PDF Export)</p>
       <p class="rp-proj-desc">A hospitality analytics dashboard built in Power BI covering booking patterns, revenue insights, guest segmentation by loyalty tier, and booking status analysis for a Singapore property. Designed to support data-driven decision-making across revenue management, marketing, and operations.</p>
       <a href="mailto:paulinekwok@live.com?subject=Navaya%20PBIX%20File%20Request" class="rp-proj-email-note"><i class="ti ti-mail" style="font-size:13px;"></i> Email me to request the PBIX file</a>
     </div>
@@ -890,7 +926,7 @@
     <div class="rp-proj-body">
       <p class="rp-proj-num">05</p>
       <p class="rp-proj-title"><a href="https://public.tableau.com/app/profile/pauline.kwok/viz/PeopleAnalytics1_17424890407150/MainDashboard?publish=yes" target="_blank" rel="noopener">People Analytics Dashboard (Diversity) <i class="ti ti-external-link" style="font-size:13px;vertical-align:-1px;"></i></a></p>
-      <p class="rp-proj-sub">Sample Tableau Dashboard</p>
+      <p class="rp-proj-sub">Tableau &middot; People &amp; Diversity Analytics</p>
       <p class="rp-proj-desc">An interactive Tableau dashboard tracking headcount, attrition, diversity, and hiring trends across an organization. Features filters for departments, locations, and time periods so HR and people teams can uncover workforce insights and act on them with confidence.</p>
     </div>
     <a class="rp-proj-thumb is-top-left" href="https://public.tableau.com/app/profile/pauline.kwok/viz/PeopleAnalytics1_17424890407150/MainDashboard?publish=yes" target="_blank" rel="noopener" aria-label="Open People Analytics Dashboard">
@@ -913,7 +949,7 @@
         <div class="rp-form-field"><label for="rp-email">Email</label><input id="rp-email" type="email" name="email" placeholder="jane@company.com" required></div>
         <div class="rp-form-field"><label for="rp-subject">Subject</label><input id="rp-subject" type="text" name="subject" placeholder="Collaboration, opportunity, or just saying hi" required></div>
         <div class="rp-form-field"><label for="rp-message">Message</label><textarea id="rp-message" name="message" placeholder="Tell me a little about what you have in mind." required></textarea></div>
-        <input type="hidden" name="_subject" value="New message from paulinekwok.com">
+        <input type="hidden" name="_subject" value="New message from paulinekwok.github.io">
         <button class="rp-btn-solid rp-form-submit" type="submit" id="rp-form-btn">Say hello</button>
         <p class="rp-form-status" id="rp-form-status" role="status" aria-live="polite"></p>
       </form>
